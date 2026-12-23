@@ -1,0 +1,2 @@
+docker build -t devops-1 .
+docker run --name devops-1 -p 5000 devops-1
